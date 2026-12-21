@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="Khazna Cash System">
+  <title>Khazna Cash System</title>
+  <rect x="1" y="1" width="518" height="174" rx="14" fill="#1c1a2b" stroke="#3C3489" stroke-width="1.5"/>
+  <rect x="1" y="24" width="4" height="40" fill="#5DCAA5"/>
+  <text x="28" y="38" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#5DCAA5">// full-stack · business ops</text>
+  
+  <text x="28" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#EEEDFE">Khazna Cash System</text>
+  <text x="28" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b9b4e6">Cash, invoices and stock for two companies</text>
+  <text x="28" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b9b4e6">with strict per-company isolation.</text>
+  <g><rect x="28" y="140" width="72" height="24" rx="6" fill="#085041"/><text x="64" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">FastAPI</text></g><g><rect x="108" y="140" width="65" height="24" rx="6" fill="#085041"/><text x="140.5" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">SQLite</text></g><g><rect x="181" y="140" width="44" height="24" rx="6" fill="#085041"/><text x="203" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">JWT</text></g>
+</svg>

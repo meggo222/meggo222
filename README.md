@@ -27,6 +27,24 @@ class AhmedMaged:
   <img src="assets/stack.svg" alt="Tech stack: Python, SQL, SQL Server, T-SQL, dbt, ETL, data warehousing, data modeling, Jupyter, machine learning, React, Next.js, TypeScript, JavaScript, Node.js, Tailwind CSS, Supabase, PostgreSQL, Firebase, PWA" width="100%"/>
 </p>
 
+### `$ ls ./projects/data-ai`
+
+<p align="center">
+  <a href="https://github.com/meggo222/Netpulse-real-time-telecom-monitoring"><img src="assets/cards/netpulse.svg" alt="NetPulse: real-time telecom network monitoring" width="49%"/></a>
+  <a href="https://github.com/meggo222/RetailIQ"><img src="assets/cards/retailiq.svg" alt="RetailIQ: e-commerce price analytics" width="49%"/></a>
+  <a href="https://github.com/meggo222/Data_warehouse_proj"><img src="assets/cards/data-warehouse.svg" alt="Modern Data Warehouse on SQL Server" width="49%"/></a>
+  <a href="https://github.com/meggo222/DataWarehouseAnalytics"><img src="assets/cards/sales-analytics.svg" alt="Sales Warehouse Analytics" width="49%"/></a>
+</p>
+
+### `$ ls ./projects/full-stack`
+
+<p align="center">
+  <a href="https://github.com/meggo222/FinishPilot"><img src="assets/cards/finishpilot.svg" alt="FinishPilot: SaaS for fit-out firms (live)" width="49%"/></a>
+  <a href="https://github.com/meggo222/Aurelian-Motors"><img src="assets/cards/aurelian-motors.svg" alt="Aurelian Motors: luxury car showroom" width="49%"/></a>
+  <a href="https://github.com/meggo222/NOWHERE-Store"><img src="assets/cards/nowhere-store.svg" alt="NOWHERE Store: fashion e-commerce" width="49%"/></a>
+  <a href="https://github.com/meggo222/Khazna-Cash-System"><img src="assets/cards/khazna.svg" alt="Khazna: cash management system" width="49%"/></a>
+</p>
+
 ### `$ git log --graph`
 
 <p align="center">

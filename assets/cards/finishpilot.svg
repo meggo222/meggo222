@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="176" viewBox="0 0 520 176" role="img" aria-label="FinishPilot">
+  <title>FinishPilot</title>
+  <rect x="1" y="1" width="518" height="174" rx="14" fill="#1c1a2b" stroke="#3C3489" stroke-width="1.5"/>
+  <rect x="1" y="24" width="4" height="40" fill="#5DCAA5"/>
+  <text x="28" y="38" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" fill="#5DCAA5">// full-stack · saas</text>
+  <g><rect x="430" y="22" width="62" height="24" rx="12" fill="none" stroke="#5DCAA5" stroke-width="1.5"/><circle cx="446" cy="34" r="4" fill="#5DCAA5"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="456" y="38.5" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#5DCAA5">live</text></g>
+  <text x="28" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#EEEDFE">FinishPilot</text>
+  <text x="28" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b9b4e6">SaaS for fit-out firms: projects, site</text>
+  <text x="28" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#b9b4e6">progress, finance and a client portal.</text>
+  <g><rect x="28" y="140" width="80" height="24" rx="6" fill="#085041"/><text x="68" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">React 19</text></g><g><rect x="116" y="140" width="94" height="24" rx="6" fill="#085041"/><text x="163" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">TypeScript</text></g><g><rect x="218" y="140" width="80" height="24" rx="6" fill="#085041"/><text x="258" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">Supabase</text></g><g><rect x="306" y="140" width="44" height="24" rx="6" fill="#085041"/><text x="328" y="156.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#9FE1CB">PWA</text></g>
+</svg>
