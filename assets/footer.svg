@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="Thanks for visiting">
+  <title>Thanks for visiting</title>
+  <path d="M0 45 Q125 15 250 45 T500 45 T750 45 T1000 45" fill="none" stroke="#3C3489" stroke-width="2"/>
+  <circle r="6" fill="#5DCAA5"><animateMotion dur="6s" repeatCount="indefinite" path="M0 45 Q125 15 250 45 T500 45 T750 45 T1000 45"/></circle>
+  <rect x="330" y="24" width="340" height="42" rx="21" fill="#14121f" stroke="#534AB7" stroke-width="1.5"/>
+  <text x="500" y="51" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="19" fill="#AFA9EC">thanks for visiting  :)</text>
+</svg>

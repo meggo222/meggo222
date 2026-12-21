@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ahmed Maged, Data and AI Engineer, Full-Stack Developer">
+  <title>Ahmed Maged | Data &amp; AI Engineer · Full-Stack Developer</title>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#26215C"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
+    <clipPath id="c1"><rect x="64" y="198" height="40" width="0"><animate attributeName="width" values="0;280.8;280.8;0;0" keyTimes="0;0.16;0.36;0.44;1" dur="10s" repeatCount="indefinite" calcMode="discrete" /></rect></clipPath>
+    <clipPath id="c2"><rect x="64" y="198" height="40" width="0"><animate attributeName="width" values="0;0;312;312;0;0" keyTimes="0;0.5;0.68;0.9;0.96;1" dur="10s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="#14121f"/>
+    <rect width="1200" height="320" fill="url(#dots)" opacity="0.7"/>
+    <rect y="0" width="380" height="3" fill="#5DCAA5"><animate attributeName="x" from="-380" to="1200" dur="5s" repeatCount="indefinite"/></rect>
+    <rect y="317" width="260" height="3" fill="#7F77DD"><animate attributeName="x" from="1200" to="-260" dur="7s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#26215C" stroke-width="2"/>
+
+  <text x="64" y="96" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="22" fill="#5DCAA5">&gt; hello world, i'm</text>
+  <text x="61" y="170" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700" fill="#EEEDFE">Ahmed Maged</text>
+
+  <text x="64" y="228" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="26" fill="#AFA9EC" textLength="280.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#c1)">Data &amp; AI Engineer</text>
+  <text x="64" y="228" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="26" fill="#AFA9EC" textLength="312" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">Full-Stack Developer</text>
+  <rect y="206" width="3" height="28" fill="#5DCAA5" x="64">
+    <animate attributeName="x" values="64;348.8;348.8;64;64;380;380;64;64" keyTimes="0;0.16;0.36;0.44;0.5;0.68;0.9;0.96;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <text x="64" y="276" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="19" fill="#7F77DD">data pipelines  ·  ai systems  ·  web products</text>
+
+  <path d="M800 92 H1060 V206 H800" fill="none" stroke="#3C3489" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></path>
+  <circle r="5" fill="#5DCAA5"><animateMotion dur="4.2s" begin="0s" repeatCount="indefinite" path="M800 92 H1060 V206 H800"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="4.2s" begin="0s" repeatCount="indefinite"/></circle><circle r="5" fill="#5DCAA5"><animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite" path="M800 92 H1060 V206 H800"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="4.2s" begin="1.4s" repeatCount="indefinite"/></circle><circle r="5" fill="#5DCAA5"><animateMotion dur="4.2s" begin="2.8s" repeatCount="indefinite" path="M800 92 H1060 V206 H800"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="4.2s" begin="2.8s" repeatCount="indefinite"/></circle>
+  
+  <g>
+    <circle cx="800" cy="92" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="800" cy="92" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <text x="800" y="138" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">sources</text>
+  </g>
+  <g>
+    <circle cx="930" cy="92" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="930" cy="92" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <text x="930" y="138" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">etl</text>
+  </g>
+  <g>
+    <circle cx="1060" cy="92" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="1060" cy="92" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <text x="1060" y="138" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">warehouse</text>
+  </g>
+  <g>
+    <circle cx="1060" cy="206" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="1060" cy="206" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="2.1s" repeatCount="indefinite"/></circle>
+    <text x="1060" y="252" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">ml model</text>
+  </g>
+  <g>
+    <circle cx="930" cy="206" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="930" cy="206" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="2.8s" repeatCount="indefinite"/></circle>
+    <text x="930" y="252" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">api</text>
+  </g>
+  <g>
+    <circle cx="800" cy="206" r="24" fill="#1c1a2b" stroke="#534AB7" stroke-width="2"/>
+    <circle cx="800" cy="206" r="7" fill="#7F77DD"><animate attributeName="fill" values="#7F77DD;#5DCAA5;#7F77DD" dur="4.2s" begin="3.5s" repeatCount="indefinite"/></circle>
+    <text x="800" y="252" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="16" fill="#AFA9EC">web app</text>
+  </g>
+</svg>
